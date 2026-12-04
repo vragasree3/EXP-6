@@ -122,7 +122,6 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 
 
-<img width="1600" height="867" alt="NEGATIVE DISP EXP-06" src="https://github.com/user-attachments/assets/459e80c7-7997-420e-b5d8-5f576c55f9ff" />
 
 *Figure 4:* LVDT characteristics
 
